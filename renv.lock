@@ -144,14 +144,6 @@
         "utils"
       ]
     },
-    "brio": {
-      "Package": "brio",
-      "Version": "1.1.5",
-      "Source": "Repository",
-      "Requirements": [
-        "R"
-      ]
-    },
     "bslib": {
       "Package": "bslib",
       "Version": "0.12.0",
@@ -226,16 +218,6 @@
         "R"
       ]
     },
-    "crayon": {
-      "Package": "crayon",
-      "Version": "1.5.3",
-      "Source": "Repository",
-      "Requirements": [
-        "grDevices",
-        "methods",
-        "utils"
-      ]
-    },
     "crosstalk": {
       "Package": "crosstalk",
       "Version": "1.2.2",
@@ -284,19 +266,6 @@
         "cli",
         "R",
         "R6",
-        "utils"
-      ]
-    },
-    "diffobj": {
-      "Package": "diffobj",
-      "Version": "0.3.10",
-      "Source": "Repository",
-      "Requirements": [
-        "crayon",
-        "methods",
-        "R",
-        "stats",
-        "tools",
         "utils"
       ]
     },
@@ -702,7 +671,7 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspBase",
-      "RemoteSha": "82219ae3a95022da2ec9eff3482f83edcc24923c"
+      "RemoteSha": "24b23ebaa8f0ce1be51d9dee33cbecd07e838ffe"
     },
     "jaspGraphs": {
       "Package": "jaspGraphs",
@@ -728,7 +697,7 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspGraphs",
-      "RemoteSha": "dbfed0bee84337a700a10f2fb3277db4722715af"
+      "RemoteSha": "aa54caad3b93bc3190bed633ae8b2b3a7fa17b75"
     },
     "jmvcore": {
       "Package": "jmvcore",
@@ -1106,25 +1075,6 @@
         "utils"
       ]
     },
-    "pkgload": {
-      "Package": "pkgload",
-      "Version": "1.5.3",
-      "Source": "Repository",
-      "Requirements": [
-        "cli",
-        "desc",
-        "fs",
-        "glue",
-        "lifecycle",
-        "methods",
-        "pkgbuild",
-        "processx",
-        "R",
-        "rlang",
-        "rprojroot",
-        "utils"
-      ]
-    },
     "plotly": {
       "Package": "plotly",
       "Version": "4.12.1",
@@ -1179,12 +1129,6 @@
         "graphics",
         "stats"
       ]
-    },
-    "praise": {
-      "Package": "praise",
-      "Version": "1.0.0",
-      "Source": "Repository",
-      "Requirements": []
     },
     "processx": {
       "Package": "processx",
@@ -1297,14 +1241,6 @@
         "utils",
         "xfun",
         "yaml"
-      ]
-    },
-    "rprojroot": {
-      "Package": "rprojroot",
-      "Version": "2.1.1",
-      "Source": "Repository",
-      "Requirements": [
-        "R"
       ]
     },
     "rvg": {
@@ -1475,32 +1411,6 @@
         "utils"
       ]
     },
-    "testthat": {
-      "Package": "testthat",
-      "Version": "3.3.2",
-      "Source": "Repository",
-      "Requirements": [
-        "brio",
-        "callr",
-        "cli",
-        "desc",
-        "evaluate",
-        "jsonlite",
-        "lifecycle",
-        "magrittr",
-        "methods",
-        "pkgload",
-        "praise",
-        "processx",
-        "ps",
-        "R",
-        "R6",
-        "rlang",
-        "utils",
-        "waldo",
-        "withr"
-      ]
-    },
     "textshaping": {
       "Package": "textshaping",
       "Version": "1.1.0",
@@ -1603,23 +1513,6 @@
         "rlang"
       ]
     },
-    "vdiffr": {
-      "Package": "vdiffr",
-      "Version": "1.0.9",
-      "Source": "Repository",
-      "Requirements": [
-        "cpp11",
-        "diffobj",
-        "glue",
-        "grDevices",
-        "htmltools",
-        "lifecycle",
-        "R",
-        "rlang",
-        "testthat",
-        "xml2"
-      ]
-    },
     "vipor": {
       "Package": "vipor",
       "Version": "0.4.7",
@@ -1636,19 +1529,6 @@
       "Source": "Repository",
       "Requirements": [
         "R"
-      ]
-    },
-    "waldo": {
-      "Package": "waldo",
-      "Version": "0.6.2",
-      "Source": "Repository",
-      "Requirements": [
-        "cli",
-        "diffobj",
-        "glue",
-        "methods",
-        "R",
-        "rlang"
       ]
     },
     "withr": {

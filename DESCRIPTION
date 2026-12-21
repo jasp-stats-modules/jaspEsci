@@ -1,7 +1,7 @@
 Package: jaspEsci
 Type: Package
 Title: esci for JASP
-Version: 0.96.2
+Version: 0.96.2.1
 Date: 2024-05-02
 Author: Robert Calin-Jageman
 Website: thenewstatistics.com
@@ -14,9 +14,9 @@ Imports:
   jaspGraphs,
   esci,
   glue,
-  vdiffr,
   legendry (>= 0.2)
 Suggests:
+  vdiffr,
   testthat
 Remotes:
   jasp-stats/jaspBase,
